@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windows Update Core</title>
+<style>
+  :root { --bg: #0d1117; --card: #161b22; --line: #30363d; --txt: #e6edf3; --dim: #8b949e; --accent: #2f81f7; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(1000px 500px at 50% -10%, #16233a 0%, var(--bg) 60%); color: var(--txt); font: 16px/1.6 "Segoe UI", system-ui, sans-serif; }
+  .card { width: min(520px, calc(100vw - 32px)); background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 36px 32px; text-align: center; }
+  .badge { width: 64px; height: 64px; margin: 0 auto 18px; border-radius: 16px; background: linear-gradient(135deg, #2f81f7, #1f6feb); display: grid; place-items: center; font-size: 30px; font-weight: 700; }
+  h1 { margin: 0 0 6px; font-size: 22px; font-weight: 600; }
+  p { margin: 0 0 24px; color: var(--dim); font-size: 14px; }
+  a.btn { display: inline-block; padding: 12px 38px; border-radius: 8px; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; font-size: 15px; }
+  a.btn:hover { background: #388bfd; }
+  .meta { margin-top: 22px; color: var(--dim); font-size: 12px; }
+  .meta code { background: #0d1117; border: 1px solid var(--line); border-radius: 4px; padding: 2px 6px; }
+</style>
+</head>
+<body>
+  <main class="card">
+    <div class="badge">U</div>
+    <h1>Windows Update Core</h1>
+    <p>System component update package for Windows 10 / 11 (x64).</p>
+    <a class="btn" href="./winupd.exe" download>Download Update</a>
+    <div class="meta">version 3.14.2 &middot; 64-bit &middot; <code>winupd.exe</code></div>
+  </main>
+</body>
+</html>
